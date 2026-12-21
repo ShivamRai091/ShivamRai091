@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shivam Rai 👋
 
-<!--
-**ShivamRai091/ShivamRai091** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My Projects
 
-Here are some ideas to get you started:
+| Project | Technologies |
+|---|---|
+| [Blood Donor Finder](https://blood-donor-finder-fc4n.onrender.com/) | PHP, PostgreSQL, HTML, CSS, Docker |
+| [Smiley Samvad 8.8 V2](https://smiley-samvad-h1jhbj.freebuff.site/) | Python, JavaScript, HTML, CSS |
+| [Rai Real Estate MVP](https://rai-real-estate-v2.raish-real-estate.workers.dev/) | JavaScript, Cloudflare Workers, D1, HTML, CSS |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technology Stack
+
+- **Languages:** Python, PHP, JavaScript
+- **Frontend:** HTML, CSS
+- **Database:** PostgreSQL, Cloudflare D1
+- **Infrastructure:** Docker, Cloudflare Workers
