@@ -2,7 +2,7 @@
 
 **QA Tester Intern | B.Sc. Computer Science (2027) | Web Development & AI Projects**
 
-Mumbai Metropolitan Region, India · [LinkedIn]((https://www.linkedin.com/in/shivam-rai-2688sd8/)) · [Portfolio](https://shivamrai091.github.io/sd8-portfolio/)
+Mumbai Metropolitan Region, India · [LinkedIn]([https://www.linkedin.com/in/shivam-rai-2688sd8/]) · [Portfolio](https://shivamrai091.github.io/sd8-portfolio/)
 
 ## About Me
 
