@@ -1,4 +1,4 @@
-# Hi, I'm Shivam Ajay Rai 👋
+# Hi, I'm Shivam Rai 👋
 
 **QA Tester Intern | B.Sc. Computer Science (2027) | Web Development & AI Projects**
 
