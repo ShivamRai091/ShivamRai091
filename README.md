@@ -52,6 +52,76 @@ A property-listing and construction-services web application MVP.
 
 **Technologies:** JavaScript · HTML · CSS · Cloudflare Workers · D1 SQL · Wrangler
 
+## Coding & Programming Showcase
+
+Selected short excerpts from my project source files. These illustrate implementation and testing patterns without exposing complete application code or private data.
+
+<details>
+<summary><b>JavaScript — Input validation | Rai Real Estate MVP</b></summary>
+
+```javascript
+function asInteger(value,min,max,label){
+ const n=Number(value);
+ if(!Number.isSafeInteger(n)||n<min||n>max)throw new RangeError(`${label} must be between ${min} and ${max}`);
+ return n;
+}
+```
+
+Validates numeric inputs and rejects values outside an allowed range.
+
+</details>
+
+<details>
+<summary><b>PHP — Data validation | Blood Donor Finder</b></summary>
+
+```php
+$group = $input['blood_group'] ?? null;
+if (!is_string($group) || !in_array($group, BDF_PROFILE_GROUPS, true)) {
+    $errors[] = 'Select a valid blood group.';
+} else {
+    $data['blood_group'] = $group;
+}
+```
+
+Validates a submitted value against an allowed list before database operations.
+
+</details>
+
+<details>
+<summary><b>PostgreSQL — Aggregation | Blood Donor Finder</b></summary>
+
+```sql
+SELECT blood_group,
+    COUNT(*) AS request_count,
+    COALESCE(SUM(units_required),0) AS units_required
+FROM blood_requests
+WHERE status IN ('pending','approved')
+GROUP BY blood_group
+```
+
+Groups open requests and calculates aggregate demand without displaying individual donor or requester records.
+
+</details>
+
+<details>
+<summary><b>Python — Automated HTTP regression test | Smiley Samvad V2</b></summary>
+
+```python
+def test_javascript_mime_type(self):
+    status, headers, body = self.request("GET", "/brain.mjs")
+    self.assertEqual(status, 200)
+    self.assertIn("text/javascript", dict(headers)["Content-Type"])
+    self.assertIn(b"export function reply", body)
+```
+
+Checks response status, content type and expected JavaScript output using Python unittest.
+
+</details>
+
+*These are source excerpts, not standalone applications. Full source, credentials and private records are not included here.*
+
+
+
 ## Technical Skills
 
 | Area | Technologies & focus |
